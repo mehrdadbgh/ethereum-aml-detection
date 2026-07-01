@@ -1,0 +1,1501 @@
+[ {
+  "source" : "0x036cec1a199234fc02f72d29e596a09440825f1c",
+  "target" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "value" : 171752906.9822352,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploit Contract 1",
+  "target_label" : "Euler Hacker",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "value" : 83700000,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Deployer",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x79224bc0bf70ec34f0ef56ed8251619499a59def",
+  "target" : "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+  "value" : 75731856.5769101,
+  "source_hacker" : "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "Beanstalk Hacker",
+  "case_name" : "Beanstalk Farms"
+}, {
+  "source" : "0x2dccdb493827e15a5dc8f8b72147e6c4a5620857",
+  "target" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "value" : 57989450,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Harmony Hacker",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x58f4baccb411acef70a5f6dd174af7854fc48fa9",
+  "target" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "value" : 49874872.89399028,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony H3 Converter",
+  "target_label" : "Harmony Hacker",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x58f4baccb411acef70a5f6dd174af7854fc48fa9",
+  "value" : 41252800,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "Harmony H3 Converter",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "target" : "0x663ad6b822537d1e8108436a80e4c1cca4ccf448",
+  "value" : 39782321.14211659,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Nomad Hacker",
+  "target_label" : "Nomad Laundering Wallet",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9e91ae672e7f7330fc6b9bab9c259bd94cd08715",
+  "target" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "value" : 37448400,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony H2 Converter",
+  "target_label" : "Harmony Hacker",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+  "value" : 22781752.75,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Exploiter 5",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0x46e0be2df97dac791fc8e30cf2b2e4f58c50cf55",
+  "value" : 22781752.75,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Exploiter 7",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0xc4e04ac48639ff077ebb36e7cfe0c4993b7b208e",
+  "value" : 22781752.75,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Exploiter 6",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0x8765a35394c98e81b9d56d44248e1199d8e38a4c",
+  "value" : 22695626.1,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Exploiter 8",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x8765a35394c98e81b9d56d44248e1199d8e38a4c",
+  "target" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "value" : 22695315.5,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Exploiter 8",
+  "target_label" : "Euler Deployer",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x1ec6f83b55c3f4cefc630442716872ba15f16430",
+  "value" : 21643560,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x752023bcdd7672755a04e36e2c9770944e9b3ccf",
+  "value" : 21643560,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x809dc735e80be1578ad4fe04a30aa6b7e280c5e4",
+  "value" : 21643560,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x5238ccab659ab626daf0c80910c69ee96632f975",
+  "value" : 21643560,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d1b0c32b52583fd155ea6a2df10214270da9843",
+  "target" : "0xcad001c30e96765ac90307669d578219d4fb1dce",
+  "value" : 20000000,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 2,
+  "token_symbol" : "DAI",
+  "source_label" : "",
+  "target_label" : "EulerDAO Treasury",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+  "target" : "0x0d1b0c32b52583fd155ea6a2df10214270da9843",
+  "value" : 20000000,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploiter 5",
+  "target_label" : "",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x9e91ae672e7f7330fc6b9bab9c259bd94cd08715",
+  "value" : 16674699.999999002,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "Harmony H2 Converter",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "target" : "0x31be367443e18458a2784ad7b0ba9224b6c25d72",
+  "value" : 16466400,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Harmony Hacker",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0xf9fb1c508ff49f78b60d3a96dea99fa5d7f3a8a6",
+  "target" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "value" : 15720000.000000002,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "Harmony Hacker",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x46e0be2df97dac791fc8e30cf2b2e4f58c50cf55",
+  "target" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "value" : 13222737.5,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Exploiter 7",
+  "target_label" : "Euler Deployer",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+  "target" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "value" : 11993977.5,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Exploiter 5",
+  "target_label" : "Euler Deployer",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xc4e04ac48639ff077ebb36e7cfe0c4993b7b208e",
+  "target" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "value" : 11993977.5,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Exploiter 6",
+  "target_label" : "Euler Deployer",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xc4e04ac48639ff077ebb36e7cfe0c4993b7b208e",
+  "target" : "0xcad001c30e96765ac90307669d578219d4fb1dce",
+  "value" : 10787465.25,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploiter 6",
+  "target_label" : "EulerDAO Treasury",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x46e0be2df97dac791fc8e30cf2b2e4f58c50cf55",
+  "target" : "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+  "value" : 9557465.25,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploiter 7",
+  "target_label" : "Euler Exploiter 5",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xebc29199c817dc47ba12e3f86102564d640cbf99",
+  "target" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "value" : 8877507.348306697,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploit Contract 2",
+  "target_label" : "Euler Hacker",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x1ec6f83b55c3f4cefc630442716872ba15f16430",
+  "target" : "0x432a9cb4353bed67ec5351734d4a44c0826847ae",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x31be367443e18458a2784ad7b0ba9224b6c25d72",
+  "target" : "0xb231759890157ca3bd7d664b9795796660374752",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x5238ccab659ab626daf0c80910c69ee96632f975",
+  "target" : "0x4fd7d95f721dac5b01daf306fa686b1f8c4dd66a",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x5238ccab659ab626daf0c80910c69ee96632f975",
+  "target" : "0x569c6530a8fdbcf8a9967795bed367f785e32d07",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x1ec6f83b55c3f4cefc630442716872ba15f16430",
+  "target" : "0x4507ac1bdf4ae5e61ffcec3a9aeda312e2505970",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x809dc735e80be1578ad4fe04a30aa6b7e280c5e4",
+  "target" : "0x89f89d61644c6e606efb25a01210159f102fbd8b",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x809dc735e80be1578ad4fe04a30aa6b7e280c5e4",
+  "target" : "0x40efc580e5cb5701797a762990d9e690108dadfd",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x752023bcdd7672755a04e36e2c9770944e9b3ccf",
+  "target" : "0xec3e23e7a7782b1b2d77901c478823c701d912ea",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x752023bcdd7672755a04e36e2c9770944e9b3ccf",
+  "target" : "0x482f32c3e1a851a1dc08931e3087ac5a209f3342",
+  "value" : 7214400.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x5238ccab659ab626daf0c80910c69ee96632f975",
+  "target" : "0x8bab0b7962fb7537e7766175f211d8e4f7afa834",
+  "value" : 7210800.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x752023bcdd7672755a04e36e2c9770944e9b3ccf",
+  "target" : "0xe71d5fa89d1086d5c3b0ab03eeee2483d2d5ca97",
+  "value" : 7210800.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x809dc735e80be1578ad4fe04a30aa6b7e280c5e4",
+  "target" : "0x20dbccd46eef96a1b78383cf0d26bb575ec00201",
+  "value" : 7210800.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0x1ec6f83b55c3f4cefc630442716872ba15f16430",
+  "target" : "0x8a0858888beeb5d1435ecd3657831699f169c3f4",
+  "value" : 7210800.0,
+  "source_hacker" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "",
+  "case_name" : "Harmony Bridge"
+}, {
+  "source" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "target" : "0xc66dfa84bc1b93df194bd964a41282da65d73c9a",
+  "value" : 5581550.0,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Hacker",
+  "target_label" : "Euler Exploiter 2",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xc66dfa84bc1b93df194bd964a41282da65d73c9a",
+  "target" : "0xcad001c30e96765ac90307669d578219d4fb1dce",
+  "value" : 3875000.0,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "ETH",
+  "source_label" : "Euler Exploiter 2",
+  "target_label" : "EulerDAO Treasury",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+  "target" : "0xcad001c30e96765ac90307669d578219d4fb1dce",
+  "value" : 344925.5,
+  "source_hacker" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 1,
+  "token_symbol" : "DAI",
+  "source_label" : "Euler Exploiter 5",
+  "target_label" : "EulerDAO Treasury",
+  "case_name" : "Euler Finance"
+}, {
+  "source" : "0x2796317b0ff8538f253012862c06787adfb8ceb6",
+  "target" : "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+  "value" : 307061.6038272872,
+  "source_hacker" : "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+  "hop_index" : 0,
+  "token_symbol" : "ETH",
+  "source_label" : "",
+  "target_label" : "Beanstalk Hacker",
+  "case_name" : "Beanstalk Farms"
+}, {
+  "source" : "0x2bc27b9e77b3870532b59322fd9567e0b23a34d1",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xe03e573b8990cf2742662738f8bfcbdf59e2d381",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xf09d768facf97fb2b583a877b4706778f3979cc8",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x88ff3e84b7d4e412372aed3772c1878721c59a7e",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xaf690076983b56d3c5ea79ce163241d199c55e80",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xaafec9cdd27ef741695028cfed5a37b1bb395fe3",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x2e330001e1cb1974ad5138f6869fea49772c909e",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9f36dc8772da75f956f69575a6c764484cb4b9c5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x6194e52d47b137a70e9e98876df5496676e28b0f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x2c98dc3a913f805e0e81ef1f44a71af41062d787",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x4a30ee097bee0af86f0d91e2a694b13ff1fa135c",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xe1e9c96c04bfcbbcab5f99acf6b1b070fe0f6731",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x03edae972163d812c8b060dd3a938048c102511f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x98e26fa31a40b0fd1d9a99afd47d7cfce0d966b8",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x19d6d0498da938b5fca82ababccd505331dd352f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x36d2bf5317e2391776fc344022a8fa8709c4aade",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x56a118dcf5d5dfa736e9aec5d61cf580eb78d773",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xd81ede1d572f6a7619fd568e7ba5ba71b3584b00",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x886174746decbb10670c40956e9d9dc1fc24864a",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x2fcfce6cd2e639604eb43586b06651a1e8b68abc",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x58679fdfa296df9cdef5b0ac188ec6c5d7ba1fba",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x55150125b73c15af921d861452878576fd713318",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x003a749b59b8ba34cefe91330a2d036e4945fc55",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x21eae9e1d65be79f931d6bccb08172bceb1104ae",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x2b800db7e403bb0f94200d851061f6d15725a003",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x599e7482967ccb35a5ff09b8d1081244001ddfda",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xfa16c92b93cfc9397f5fdc4c35e7c3e787d81344",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xaf60a9780d417655f6565a974a3cbbf9d6964fbe",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x92b4fdd52367797f7b1904d6126c8bb3e884bc23",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xe47ed5047f153a2a3cd851569dfe4da69fb611df",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xe2ab2ee30a01007c1922d5933561e05cdd7ad4d0",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xfe889ad7a9e6d04e2a5db8e30375f00ebdc02ada",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x55a9b13c72fe3e2c00280412c4f696b21bfa61c9",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x5453bb171f17d3c1b115ddab8ce0df4bbe9d1349",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xc57e53b43df118d4067b4542dc747076582d1f8f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x0e1cddae93101b8dd4464483f117701e3864d1d2",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xa15c8b964e185057e3bab839cf1ba46a8a862700",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xd1a5b886b92f7f7b1f1bf0be9030ae024e2dd94d",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x2f331eb05040b184e786979a9d6302e615aeec77",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x98f828d9943e99118eeccaffdb175ef5a00f9131",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x807a9a188b3956841af2f8a036cf5cc2c6e6d75d",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x37dcbac8782bfe39a1f4905836e96ed65e29acd0",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x62163c327de6274f7b507ebcd57582800ea745b5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xfb811aa5c8d38376778e4466cbf796ad020ebfba",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9d95e16ae9d5b70e873354682c452987fd8b1620",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xda8fe49555cc9672fb3641cb5e9b86c295de56fb",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x87b845f6d4106ab781a52a46d398523d07c16bce",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xfabe2c2a1151addd80b20885813160de34fed671",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x17994c8070d6ecea93c63723bfa51e5517c66f69",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x6294c0c1a3aa2ff41cbced7f6cd022ad9ee90933",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9ff78adf81db06a2895bee03492d61369249065a",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9b9de721e70c33ed56e2fd3d124f9b779c4f05ac",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x9c182a0a8fbc930e1c86628c8bab79fa5927aa92",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x1459a871c787df5747b5f55f72d408490cbd4e4f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x0279a1cd96365e5578f62e097df4f4059b646d98",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x459294963bf4c6a11f708c7198c65024aca1988c",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb2f946ad19ac78247d57768a8fb59febe64446b0",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb31131918fd9d2d2ab36185a6d76876ee777797f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x874bc69e94e0fbcde68a22c484492785b83991d6",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x01495841f6b00215af42a352290473ccf3887af5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x20a94ab649db8b7117419421b16d8f6ada0de1ad",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xa6976cfd505b5b547575944b7e87e9162ab80f44",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x872cf23e406d2bb96c9f0873ec10c28620933e49",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x66f6f2e119c20848d36fe67bf40684e602489be3",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x78e7ac209de0ec55120f76ae917d1b546b116ddc",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xbbf4f816184acc31c0bfded56f87c3f234a48e1f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x6ae9636b3b14e6413985b7aab2f914b43c0edfa3",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x7f68337def1e42aec55a11159846e9461c193fdf",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x156c42fc7d54089afac13b45b25624c2fce35c87",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x00c16ff0202c445140a97a4ee2d74f82641e9386",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xa5bb154b1009779eb9ba3bed64914e7142f2c9e3",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xaa3238f5d80ab75c5bb997838a7eace974b76070",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xff3a1dc5b8d7b34079a4afccf8efb4c5275bce1e",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x32b5cdfdc621810205122376bfb5d93917aac5b9",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xffeda7b7dcd1aa128ddfc644c4ed13273d0e4099",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb66f6da5e4c259e265f40424717be93951125cad",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x47daed87700f6c3ae407f6b857c753ea6277c032",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x25987ddf154c38f4ced5ff7620ad0d2424453461",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xc3ef9094e3fa82e632131ffcbd48da0f7c13e574",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x986bcad9abbeac7e3bc159743c6d8c32f653c2c6",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x343a2b1274e7b23b071280e6b102b38b8eacadbb",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb3a57e9d77e8071ca1fa03afdf6743433fa0070d",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xbf21f4403762fedb34e816ce73a44a9a73e07cb5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x0c7b31b228a61c199f109ca82129c379433001b1",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x92a25337d3abde89409a58861d18b5f38e80f86f",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x13ffbaf3cf5ef302a77652a44c15f1e05c7878b5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x3f716d0802e162f90aaf8d7eec2725b8fbebb047",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x70f2dfa3490fd89ab0520a504faf33e0c803c66a",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb7cc42044e5f3a0e902224747c7ce58c1849b483",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xbaaea7526aefdae4542e0e1a97660047725febc4",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xda702470bd2f5f8f6cf1203a690d533519723b79",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb57f5638e89e3f3aa459fb70a4b0c7fb54e3b9f6",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x7a76db6e9056325eaaff9845b0879409c32b9a30",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x35e78f0b3862e5de580a37c04b68c39e4648ef65",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x7d5ff28636f54a9ea3c201d02bac5a8344073b2e",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x47ddc48e1b94651a6d6ad49a2b89517d6f872408",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xae8d38b7b8c1a87be1f1fa953cea867d3c164bb5",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xbb50875c9aa332f3f32c3f7729b706a6bfa8d312",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x69f793510973c59b6f70526089194119134c744b",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb11d35211b827d9cb457637966b9f6648909cd99",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xc918e8aa036a17b30019c6467299dacc85b46961",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xd01f4b1f1760b3d67c25e0626dc754f05a975891",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0x33e82edd9f33476ff617f84d0c4be05076b72ae1",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xb120a569496322b3b2bf54f7983c7d6cfaae530a",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+}, {
+  "source" : "0xe30f9d8b89bd93c2114dd956df80d56f13a4b6d3",
+  "target" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "value" : 202440.725413,
+  "source_hacker" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "hop_index" : 0,
+  "token_symbol" : "USDC",
+  "source_label" : "",
+  "target_label" : "Nomad Hacker",
+  "case_name" : "Nomad Bridge"
+} ]

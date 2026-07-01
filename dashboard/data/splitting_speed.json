@@ -1,0 +1,61 @@
+[ {
+  "wallet" : "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+  "hop_index" : 0,
+  "receiver_count" : 8,
+  "total_sent" : 160969339.999999,
+  "avg_per_receiver" : 20121167.499999873,
+  "minutes_to_forward" : 25,
+  "wallet_label" : "Harmony Hacker",
+  "forwarding_speed" : "FAST",
+  "case_name" : "Harmony Bridge"
+}, {
+  "wallet" : "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+  "hop_index" : 0,
+  "receiver_count" : 7,
+  "total_sent" : 96932434.35,
+  "avg_per_receiver" : 13847490.62142857,
+  "minutes_to_forward" : 81,
+  "wallet_label" : "Euler Hacker",
+  "forwarding_speed" : "MODERATE",
+  "case_name" : "Euler Finance"
+}, {
+  "wallet" : "0x1ec6f83b55c3f4cefc630442716872ba15f16430",
+  "hop_index" : 1,
+  "receiver_count" : 3,
+  "total_sent" : 21639600,
+  "avg_per_receiver" : 7213200.0,
+  "minutes_to_forward" : 0,
+  "wallet_label" : "",
+  "forwarding_speed" : "INSTANT",
+  "case_name" : "Harmony Bridge"
+}, {
+  "wallet" : "0x5238ccab659ab626daf0c80910c69ee96632f975",
+  "hop_index" : 1,
+  "receiver_count" : 3,
+  "total_sent" : 21639600,
+  "avg_per_receiver" : 7213200.0,
+  "minutes_to_forward" : 0,
+  "wallet_label" : "",
+  "forwarding_speed" : "INSTANT",
+  "case_name" : "Harmony Bridge"
+}, {
+  "wallet" : "0x752023bcdd7672755a04e36e2c9770944e9b3ccf",
+  "hop_index" : 1,
+  "receiver_count" : 3,
+  "total_sent" : 21639600,
+  "avg_per_receiver" : 7213200.0,
+  "minutes_to_forward" : 1,
+  "wallet_label" : "",
+  "forwarding_speed" : "RAPID",
+  "case_name" : "Harmony Bridge"
+}, {
+  "wallet" : "0x809dc735e80be1578ad4fe04a30aa6b7e280c5e4",
+  "hop_index" : 1,
+  "receiver_count" : 3,
+  "total_sent" : 21639600,
+  "avg_per_receiver" : 7213200.0,
+  "minutes_to_forward" : 8,
+  "wallet_label" : "",
+  "forwarding_speed" : "RAPID",
+  "case_name" : "Harmony Bridge"
+} ]

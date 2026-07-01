@@ -1,0 +1,62 @@
+// Run once, at Initialization, after seed wallets are written.
+// Tags ~50 known addresses with a label and category. Every detector
+// and the Frontier Reader filter on `category` rather than hardcoded
+// address lists, so adding a new address here propagates automatically.
+
+UNWIND [
+  {addr: '0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5', label: 'Euler Deployer',           category: 'Protocol'},
+  {addr: '0xcad001c30e96765ac90307669d578219d4fb1dce', label: 'EulerDAO Treasury',        category: 'Protocol'},
+  {addr: '0x098b716b8aaf21512996dc57eb0615e2383e2f96', label: 'Ronin Bridge Exploiter',   category: 'Known Hacker'},
+  {addr: '0x5276d8c2fe3361198b75db168f66d375724f4103', label: 'Binance Deposit',          category: 'CEX'},
+  {addr: '0x663ad6b822537d1e8108436a80e4c1cca4ccf448', label: 'Nomad Laundering Wallet',  category: 'Identified Actor'},
+  {addr: '0xc66dfa84bc1b93df194bd964a41282da65d73c9a', label: 'Euler Exploiter 2',        category: 'Identified Actor'},
+  {addr: '0xb66cd966670d962c227b3eaba30a872dbfb995db', label: 'Euler Hacker',             category: 'Hacker'},
+  {addr: '0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4', label: 'Beanstalk Hacker',        category: 'Hacker'},
+  {addr: '0xbf293d5138a2a1ba407b43672643434c43827179', label: 'Nomad Hacker',             category: 'Hacker'},
+  {addr: '0x0d043128146654c7683fbf30ac98d7b2285ded00', label: 'Harmony Hacker',           category: 'Hacker'},
+  {addr: '0xd90e2f925da726b50c4ed8d0fb90ad053324f31b', label: 'Tornado Cash Router',      category: 'Mixer'},
+  {addr: '0x910cbd523d972eb0a6f4cae4618ad62622b39dbf', label: 'Tornado Cash 10ETH',       category: 'Mixer'},
+  {addr: '0xa160cdab225685da1d56aa342ad8841c3b53f291', label: 'Tornado Cash 100ETH',      category: 'Mixer'},
+  {addr: '0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936', label: 'Tornado Cash 1ETH',      category: 'Mixer'},
+  {addr: '0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc', label: 'Tornado Cash 0.1ETH',    category: 'Mixer'},
+  {addr: '0x036cec1a199234fc02f72d29e596a09440825f1c', label: 'Euler Exploit Contract 1', category: 'Exploit Contract'},
+  {addr: '0xebc29199c817dc47ba12e3f86102564d640cbf99', label: 'Euler Exploit Contract 2', category: 'Exploit Contract'},
+  {addr: '0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676', label: 'Euler Exploiter 5',       category: 'Identified Actor'},
+  {addr: '0xc4e04ac48639ff077ebb36e7cfe0c4993b7b208e', label: 'Euler Exploiter 6',       category: 'Identified Actor'},
+  {addr: '0x46e0be2df97dac791fc8e30cf2b2e4f58c50cf55', label: 'Euler Exploiter 7',       category: 'Identified Actor'},
+  {addr: '0x8765a35394c98e81b9d56d44248e1199d8e38a4c', label: 'Euler Exploiter 8',       category: 'Identified Actor'},
+  {addr: '0x58f4baccb411acef70a5f6dd174af7854fc48fa9', label: 'Harmony H3 Converter',    category: 'Identified Actor'},
+  {addr: '0x9e91ae672e7f7330fc6b9bab9c259bd94cd08715', label: 'Harmony H2 Converter',    category: 'Identified Actor'},
+  {addr: '0x2af24e5575045a582d9c53febd48724473e67407', label: 'Euler Return Relay',       category: 'Identified Actor'},
+  {addr: '0x9008d19f58aabd9ed0d60971565aa8510560ab41', label: 'CoW Protocol GPv2',         category: 'DEX'},
+  {addr: '0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7', label: 'Curve 3pool',               category: 'DEX'},
+  {addr: '0x4585fe77225b41b697c938b018e2ac67ac5a20c0', label: 'Uniswap V3 Router 2',      category: 'DEX'},
+  {addr: '0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45', label: 'Uniswap V3 Router',        category: 'DEX'},
+  {addr: '0x7a250d5630b4cf539739df2c5dacb4c659f2488d', label: 'Uniswap V2 Router',        category: 'DEX'},
+  {addr: '0xd9e1ce17f2641f24ae83637ab66a2cca9c378b9f', label: 'SushiSwap Router',         category: 'DEX'},
+  {addr: '0x1111111254fb6c44bac0bed2854e76f90643097d', label: '1inch V4 Router',          category: 'DEX'},
+  {addr: '0x1111111254eeb25477b68fb85ed929f73a960582', label: '1inch V5 Router',          category: 'DEX'},
+  {addr: '0xf2f400c138f9fb900576263af0bc7fcde2b1b8a8', label: '1inch Aggregation Executor', category: 'DEX'},
+  {addr: '0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640', label: 'Uniswap V3 USDC/WETH 0.05%', category: 'DEX'},
+  {addr: '0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8', label: 'Uniswap V3 USDC/WETH 0.30%', category: 'DEX'},
+  {addr: '0x868a66bb9f016ab88f4a86d2eb9da299c82d3bff', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x3416cf6c708da44db2624d63ea0aaef7113527c6', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x5777d92f208679db4b9778590fa3cab3ac9e2168', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x99ac8ca7087fa4a2a1fb6357269965a2014abc35', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x7858e59e0c01ea06df3af3d20ac7b0003275d4bf', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x6c6bc977e13df9b0de53b251522280bb72383700', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc', label: 'Uniswap V2 USDC/WETH',    category: 'DEX'},
+  {addr: '0x4e68ccd3e89f51c3074ca5072bbac773960dfa36', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x11b815efb8f581194ae79006d24e0d814b7697f6', label: 'Uniswap V3 WETH/USDT',    category: 'DEX'},
+  {addr: '0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0x60594a405d53811d3bc4766596efd80fd545a270', label: 'Uniswap V3 Pool',          category: 'DEX'},
+  {addr: '0xa478c2975ab1ea89e8196811f51a7b7ade33eb11', label: 'Uniswap V2 DAI/WETH',     category: 'DEX'},
+  {addr: '0x2057cfb9fd11837d61b294d514c5bd03e5e7189a', label: 'SushiSwap SUSHI/WETH',    category: 'DEX'},
+  {addr: '0x5d94309e5a0090b165fa4181519701637b6daeba', label: 'Nomad Bridge Contract',    category: 'Bridge'},
+  {addr: '0xae7ab96520de3a18e5e111b5eaab095312d7fe84', label: 'Lido stETH',              category: 'Protocol'},
+  {addr: '0xc1e088fc1323b20bcbee9bd1b9fc9546db5624c5', label: 'Beanstalk Protocol',       category: 'Protocol'}
+] AS row
+MERGE (w:Wallet {address: row.addr})
+ON CREATE SET w.chain = 'ethereum'
+SET w.label = row.label,
+    w.category = row.category;

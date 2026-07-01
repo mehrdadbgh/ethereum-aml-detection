@@ -1,0 +1,161 @@
+[ {
+  "wallet" : "0x1c5dcdd006ea78a7e4783f9e6021c32935a10fb4",
+  "deposit_count" : 271.0,
+  "total_deposited_usd" : 75789755,
+  "hop_index" : 0,
+  "first_deposit" : "2022-04-17T12:32:49",
+  "last_deposit" : "2022-04-17T15:31:10",
+  "wallet_label" : "Beanstalk Hacker",
+  "case_name" : "Beanstalk Farms",
+  "severity" : "CRITICAL"
+}, {
+  "wallet" : "0x663ad6b822537d1e8108436a80e4c1cca4ccf448",
+  "deposit_count" : 181.0,
+  "total_deposited_usd" : 27900345,
+  "hop_index" : 1,
+  "first_deposit" : "2024-08-05T04:16:23",
+  "last_deposit" : "2024-08-08T07:01:11",
+  "wallet_label" : "Nomad Laundering Wallet",
+  "case_name" : "Nomad Bridge",
+  "severity" : "HIGH"
+}, {
+  "wallet" : "0x432a9cb4353bed67ec5351734d4a44c0826847ae",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-27T07:13:39",
+  "last_deposit" : "2022-06-27T13:58:17",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x4507ac1bdf4ae5e61ffcec3a9aeda312e2505970",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-27T14:04:41",
+  "last_deposit" : "2022-06-27T21:23:56",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x8a0858888beeb5d1435ecd3657831699f169c3f4",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-27T21:30:55",
+  "last_deposit" : "2022-06-28T06:48:49",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x569c6530a8fdbcf8a9967795bed367f785e32d07",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-07-01T01:15:17",
+  "last_deposit" : "2022-07-01T08:08:14",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x4fd7d95f721dac5b01daf306fa686b1f8c4dd66a",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-07-01T08:14:15",
+  "last_deposit" : "2022-07-01T15:51:46",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x8bab0b7962fb7537e7766175f211d8e4f7afa834",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-07-01T16:01:18",
+  "last_deposit" : "2022-07-02T05:12:09",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0xec3e23e7a7782b1b2d77901c478823c701d912ea",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-29T17:43:25",
+  "last_deposit" : "2022-06-30T06:26:07",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x482f32c3e1a851a1dc08931e3087ac5a209f3342",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-30T06:33:19",
+  "last_deposit" : "2022-06-30T13:55:05",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0xe71d5fa89d1086d5c3b0ab03eeee2483d2d5ca97",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-30T14:02:10",
+  "last_deposit" : "2022-07-01T01:07:45",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x89f89d61644c6e606efb25a01210159f102fbd8b",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-28T07:00:56",
+  "last_deposit" : "2022-06-28T14:25:52",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x40efc580e5cb5701797a762990d9e690108dadfd",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-28T14:33:43",
+  "last_deposit" : "2022-06-29T03:27:43",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0x20dbccd46eef96a1b78383cf0d26bb575ec00201",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-06-29T03:34:40",
+  "last_deposit" : "2022-06-29T17:35:36",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0xb231759890157ca3bd7d664b9795796660374752",
+  "deposit_count" : 60.0,
+  "total_deposited_usd" : 7200000.0,
+  "hop_index" : 2,
+  "first_deposit" : "2022-07-02T05:18:39",
+  "last_deposit" : "2022-07-02T11:36:30",
+  "wallet_label" : "",
+  "case_name" : "Harmony Bridge",
+  "severity" : "MEDIUM"
+}, {
+  "wallet" : "0xc66dfa84bc1b93df194bd964a41282da65d73c9a",
+  "deposit_count" : 11.0,
+  "total_deposited_usd" : 1705000.0,
+  "hop_index" : 1,
+  "first_deposit" : "2023-03-13T10:38:11",
+  "last_deposit" : "2023-03-16T01:39:23",
+  "wallet_label" : "Euler Exploiter 2",
+  "case_name" : "Euler Finance",
+  "severity" : "MEDIUM"
+} ]

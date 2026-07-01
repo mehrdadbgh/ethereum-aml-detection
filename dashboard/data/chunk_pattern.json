@@ -1,0 +1,46 @@
+[ {
+  "chunk_size" : 120000.0,
+  "frequency" : 780,
+  "case_name" : "Harmony Bridge",
+  "eth_equivalent" : 100.0
+}, {
+  "chunk_size" : 305000.0,
+  "frequency" : 247,
+  "case_name" : "Beanstalk Farms",
+  "eth_equivalent" : 100.0
+}, {
+  "chunk_size" : 30500.0,
+  "frequency" : 14,
+  "case_name" : "Beanstalk Farms",
+  "eth_equivalent" : 10.0
+}, {
+  "chunk_size" : 3050.0,
+  "frequency" : 9,
+  "case_name" : "Beanstalk Farms",
+  "eth_equivalent" : 1.0
+}, {
+  "chunk_size" : 305.0,
+  "frequency" : 1,
+  "case_name" : "Beanstalk Farms",
+  "eth_equivalent" : 0.1
+}, {
+  "chunk_size" : 155000.0,
+  "frequency" : 11,
+  "case_name" : "Euler Finance",
+  "eth_equivalent" : 100.0
+}, {
+  "chunk_size" : 165000.0,
+  "frequency" : 169,
+  "case_name" : "Nomad Bridge",
+  "eth_equivalent" : 100.0
+}, {
+  "chunk_size" : 1650.0,
+  "frequency" : 9,
+  "case_name" : "Nomad Bridge",
+  "eth_equivalent" : 1.0
+}, {
+  "chunk_size" : 165.0,
+  "frequency" : 3,
+  "case_name" : "Nomad Bridge",
+  "eth_equivalent" : 0.1
+} ]

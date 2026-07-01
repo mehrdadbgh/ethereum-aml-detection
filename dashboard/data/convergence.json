@@ -1,0 +1,28 @@
+[ {
+  "wallet" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "token" : "USDC",
+  "senders" : 191,
+  "total_received" : 38666178.55388293,
+  "avg_amount" : 202440.725413,
+  "std_dev" : 0.0,
+  "equal_amounts" : true,
+  "case_name" : "Nomad Bridge"
+}, {
+  "wallet" : "0xbf293d5138a2a1ba407b43672643434c43827179",
+  "token" : "DAI",
+  "senders" : 10,
+  "total_received" : 39753037.511357956,
+  "avg_amount" : 3975303.7511357972,
+  "std_dev" : 12187152.629277945,
+  "equal_amounts" : false,
+  "case_name" : "Nomad Bridge"
+}, {
+  "wallet" : "0xee009faf00cf54c1b4387829af7a8dc5f0c8c8c5",
+  "token" : "ETH",
+  "senders" : 6,
+  "total_received" : 131693270,
+  "avg_amount" : 14632585.555555558,
+  "std_dev" : 24760072.56438667,
+  "equal_amounts" : false,
+  "case_name" : "Euler Finance"
+} ]

@@ -1,0 +1,9 @@
+[ {
+  "sender_wallet" : "0x2af24e5575045a582d9c53febd48724473e67407",
+  "sender_label" : "Euler Return Relay",
+  "cex_address" : "0x5276d8c2fe3361198b75db168f66d375724f4103",
+  "cex_label" : "Binance Deposit",
+  "total_sent_to_cex" : 136691.23263370062,
+  "tx_count" : 1,
+  "case_name" : "Euler Finance"
+} ]

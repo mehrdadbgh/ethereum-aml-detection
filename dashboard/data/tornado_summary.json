@@ -1,0 +1,37 @@
+[ {
+  "total_deposits" : 780,
+  "total_usd" : 93600000,
+  "depositor_wallets" : 13,
+  "avg_deposit_size" : 120000.0,
+  "duration_minutes" : 7462,
+  "case_name" : "Harmony Bridge",
+  "severity" : "CRITICAL",
+  "laundering_speed" : "FAST"
+}, {
+  "total_deposits" : 271,
+  "total_usd" : 75789755,
+  "depositor_wallets" : 1,
+  "avg_deposit_size" : 279666.9926199262,
+  "duration_minutes" : 178,
+  "case_name" : "Beanstalk Farms",
+  "severity" : "CRITICAL",
+  "laundering_speed" : "RAPID"
+}, {
+  "total_deposits" : 181,
+  "total_usd" : 27900345,
+  "depositor_wallets" : 1,
+  "avg_deposit_size" : 154145.55248618784,
+  "duration_minutes" : 4484,
+  "case_name" : "Nomad Bridge",
+  "severity" : "HIGH",
+  "laundering_speed" : "FAST"
+}, {
+  "total_deposits" : 11,
+  "total_usd" : 1705000.0,
+  "depositor_wallets" : 1,
+  "avg_deposit_size" : 155000.0,
+  "duration_minutes" : 3781,
+  "case_name" : "Euler Finance",
+  "severity" : "MEDIUM",
+  "laundering_speed" : "SLOW"
+} ]
